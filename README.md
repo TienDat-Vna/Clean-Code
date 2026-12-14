@@ -51,14 +51,3 @@ Bộ tài liệu đã được **rà soát, sửa lỗi và bổ sung đầy đ�
   * [01_Chapter17_Smells_and_Heuristics.md](./08_Smells_Heuristics_and_Cheatsheet/01_Chapter17_Smells_and_Heuristics.md) *([PDF](./08_Smells_Heuristics_and_Cheatsheet/PDF/01_Chapter17_Smells_and_Heuristics.pdf) · [Word](./08_Smells_Heuristics_and_Cheatsheet/Word/01_Chapter17_Smells_and_Heuristics.docx))* — Toàn bộ **66 dấu hiệu code xấu & nguyên tắc kinh nghiệm** (`C1–C5`, `E1–E2`, `F1–F4`, `G1–G36`, `J1–J3`, `N1–N7`, `T1–T9`).
   * [02_AppendixC_Cross_References.md](./08_Smells_Heuristics_and_Cheatsheet/02_AppendixC_Cross_References.md) *([PDF](./08_Smells_Heuristics_and_Cheatsheet/PDF/02_AppendixC_Cross_References.pdf) · [Word](./08_Smells_Heuristics_and_Cheatsheet/Word/02_AppendixC_Cross_References.docx))* — Bảng tham chiếu chéo 66 nguyên tắc theo số trang sách gốc.
 * [03_Epilogue.md](./08_Smells_Heuristics_and_Cheatsheet/03_Epilogue.md) *([PDF](./08_Smells_Heuristics_and_Cheatsheet/PDF/03_Epilogue.pdf) · [Word](./08_Smells_Heuristics_and_Cheatsheet/Word/03_Epilogue.docx))* — Lời kết về kỷ luật kiểm thử và tinh thần người thợ phần mềm.
-
----
-
-## Nguồn cộng đồng & Ghi chú bản quyền
-
-* Thư mục `image/` ở gốc repo lưu toàn bộ hình minh họa dùng chung cho các tệp Markdown.
-* Nguồn bản dịch cộng đồng ban đầu:
-  * Chương 01 ~ 06: [quoctinnguyen8](https://github.com/quoctinnguyen8/Clean-Code---Tieng-Viet)
-  * Chương 07 ~ 11: [chukimmuoi](https://github.com/chukimmuoi/Clean-Code---Tieng-Viet)
-  * Trang web đọc trực tuyến: [https://cleancode.tinnq.com/](https://cleancode.tinnq.com/)
-* Bản dịch phục vụ mục đích học tập cộng đồng; vui lòng ghi nguồn khi chia sẻ và không sử dụng cho mục đích thương mại.
