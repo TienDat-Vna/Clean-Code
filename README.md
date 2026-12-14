@@ -1,5 +1,4 @@
-# Lộ trình học Clean Code (Đã hoàn thiện & sắp xếp theo chủ đề)
-
+# Lộ trình học Clean Cod
 Bộ tài liệu đã được **rà soát, sửa lỗi và bổ sung đầy đủ 100% nội dung so với bản gốc tiếng Anh** (*Clean Code: A Handbook of Agile Software Craftsmanship — Robert C. Martin*), bao gồm **Phần mở đầu**, **17 chương**, **3 phụ lục (A, B, C)** và **Lời kết**. Toàn bộ tài liệu được sắp xếp thành **9 thư mục chủ đề (`00` → `08`)** đi từ tư duy nền tảng, kỹ thuật viết code sạch hằng ngày, kiểm thử & kiến trúc hệ thống, đa luồng cho tới case study tái cấu trúc thực chiến và bảng tra cứu Code Smells.
 
 > Trong mỗi thư mục chủ đề (`00` → `08`), các bài học nằm trực tiếp dưới dạng **Markdown (`.md`)** để đọc nhanh, kèm sẵn 2 thư mục con **`PDF/`** và **`Word/`** chứa đầy đủ bản xuất in ấn tương ứng cho từng chương.
